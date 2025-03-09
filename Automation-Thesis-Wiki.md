@@ -1,6 +1,7 @@
 Welcome to the automations wiki! Find more details on each automation task on this page.
 # Artifacts
 ## Artifact creation
+Automations involved in compiling, packaging, and managing dependencies to generate an artifact.
 ### Code compilation
 - Maturity: Basic
 
@@ -10,9 +11,6 @@ Examples that implement this task are:
 - Plugin org.eclipse.xtend:xtend-maven-plugin
 - Runs "./gradlew build"
 - Uses gradle/gradle-build-action
-
-***
-
 ### Dependency management of artifact
 - Maturity: Basic
 
@@ -51,6 +49,7 @@ Examples that implement this task are:
 - Runs "zip"
 - Runs "tar"
 ## Release management
+Automations related to every aspect of the distribution of artifacts.
 ### Source code version control
 - Maturity: Intermediate
 
@@ -110,6 +109,7 @@ Examples that implement this task are:
 - Runs "docker push"
 # Development
 ## Pipeline
+Automation workflows used in a runner for execution and optimization of CI/CD pipelines.
 ### Build environment configuration
 - Maturity: Basic
 
@@ -175,6 +175,7 @@ Examples that implement this task are:
 - Runs "unzip"
 # Code quality
 ## Testing
+
 ### Run tests
 - Maturity: Basic
 
@@ -203,6 +204,7 @@ Examples that implement this task are:
 - Runs "coveralls"
 - Plugin org.eluder.coveralls:coveralls-maven-plugin
 ## Linting
+
 ### Automatic code formatting
 - Maturity: Basic
 
@@ -243,6 +245,7 @@ Examples that implement this task are:
 - Runs "twine check"
 - Plugin org.apache.maven.plugins:maven-enforcer-plugin
 ## Security and compliance
+
 ### License checks
 - Maturity: Intermediate
 
@@ -264,6 +267,7 @@ Examples that implement this task are:
 - Plugin org.apache.maven.plugins:maven-gpg-plugin
 # Collaboration
 ## Documentation
+
 ### Generate from source code
 - Maturity: Basic
 
@@ -289,6 +293,7 @@ Examples that implement this task are:
 - Uses peaceiris/actions-gh-pages
 - Uses JamesIves/github-pages-deploy-action
 ## Social coding
+
 ### Commit validation
 - Maturity: Intermediate
 
