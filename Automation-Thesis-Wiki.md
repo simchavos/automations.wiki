@@ -166,7 +166,7 @@ Examples that implement this task are:
 Examples that implement this task are: 
 - Uses actions/cache
 - Uses actions/download-artifact
-### Data processing tools
+### Data processing tools (optional)
 *Maturity: Advanced*
 
 Examples that implement this task are: 
