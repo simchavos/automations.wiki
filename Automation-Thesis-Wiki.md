@@ -3,7 +3,9 @@ Welcome to the automations wiki! Find more details on each automation task on th
 ## Artifact creation
 Automations involved in compiling, packaging, and managing dependencies to generate an artifact.
 ### Code compilation
-*Maturity: Basic*
+Maturity level: *Basic*
+
+Implemented by 14% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-compiler-plugin
@@ -12,7 +14,9 @@ Examples that implement this task are:
 - Runs "./gradlew build"
 - Uses gradle/gradle-build-action
 ### Dependency management of artifact
-*Maturity: Basic*
+Maturity level: *Basic*
+
+Implemented by 14% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-dependency-plugin
@@ -22,7 +26,9 @@ Examples that implement this task are:
 - Plugin org.apache.maven.plugins:maven-install-plugin
 - Plugin org.eclipse.tycho:tycho-p2-plugin
 ### Build tasks, resources and configuration
-*Maturity: Advanced*
+Maturity level: *Intermediate*
+
+Implemented by 13% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-resources-plugin
@@ -32,7 +38,9 @@ Examples that implement this task are:
 - Plugin org.honton.chas:exists-maven-plugin
 - Plugin org.apache.maven.plugins:maven-remote-resources-plugin
 ### Packaging
-*Maturity: Advanced*
+Maturity level: *Intermediate*
+
+Implemented by 22% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.eclipse.tycho:tycho-packaging-plugin
@@ -51,35 +59,38 @@ Examples that implement this task are:
 ## Release management
 Automations related to every aspect of the distribution of artifacts.
 ### Source code version control
-*Maturity: Intermediate*
+Maturity level: *Basic*
+
+Implemented by 4% of repositories.
 
 Examples that implement this task are: 
 - Plugin io.github.git-commit-id:git-commit-id-maven-plugin
 - Plugin pl.project13.maven:git-commit-id-plugin
 - Plugin org.apache.maven.plugins:maven-scm-plugin
 - Runs "git diff"
-### Release tagging
-*Maturity: Intermediate*
-
-Examples that implement this task are: 
-- Plugin org.apache.maven.plugins:maven-release-plugin
-- Plugin org.codehaus.mojo:buildnumber-maven-plugin
-- Uses actions/create-release
 ### Generate source and metadata artifacts
-*Maturity: Advanced*
+Maturity level: *Intermediate*
+
+Implemented by 7% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-source-plugin
 - Plugin org.eclipse.tycho:tycho-source-plugin
 - Plugin org.apache.felix:maven-bundle-plugin
 - Plugin biz.aQute.bnd:bnd-maven-plugin
-### Generate release notes
-*Maturity: Advanced*
+### Release tagging
+Maturity level: *Intermediate*
+
+Implemented by 14% of repositories.
 
 Examples that implement this task are: 
-- Uses release-drafter/release-drafter
+- Plugin org.apache.maven.plugins:maven-release-plugin
+- Plugin org.codehaus.mojo:buildnumber-maven-plugin
+- Uses actions/create-release
 ### Publish artifacts to a registry
-*Maturity: Advanced*
+Maturity level: *Intermediate*
+
+Implemented by 36% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-assembly-plugin
@@ -92,8 +103,17 @@ Examples that implement this task are:
 - Uses pypa/gh-action-pypi-publish
 - Runs "poetry publish"
 - Uses actions/create-release
+### Generate release notes
+Maturity level: *Advanced*
+
+Implemented by 1% of repositories.
+
+Examples that implement this task are: 
+- Uses release-drafter/release-drafter
 ### Containerization
-*Maturity: Advanced*
+Maturity level: *Advanced*
+
+Implemented by 6% of repositories.
 
 Examples that implement this task are: 
 - Uses docker/metadata-action
@@ -102,7 +122,9 @@ Examples that implement this task are:
 - Uses docker/setup-qemu-action
 - Runs "docker run"
 ### Push container to remote
-*Maturity: Advanced*
+Maturity level: *Advanced*
+
+Implemented by 5% of repositories.
 
 Examples that implement this task are: 
 - Uses docker/build-push-action
@@ -110,26 +132,10 @@ Examples that implement this task are:
 # Development
 ## Pipeline
 Automation workflows used in a runner for execution and optimization of CI/CD pipelines.
-### Build environment configuration
-*Maturity: Basic*
-
-Examples that implement this task are: 
-- Uses docker/setup-buildx-action
-- Uses docker/setup-qemu-action
-- Uses actions/github-script
-- Uses docker/login-action
-- Runs "export"
-- Runs "source"
-- Runs "poetry run"
-- Runs "set"
-- Uses conda-incubator/setup-miniconda
-- Plugin org.codehaus.mojo:flatten-maven-plugin
-- Uses actions/setup-python
-- Uses actions/setup-java
-- Uses actions/setup-node
-- Uses docker/setup-qemu-action
 ### Package management
-*Maturity: Intermediate*
+Maturity level: *Basic*
+
+Implemented by 36% of repositories.
 
 Examples that implement this task are: 
 - Runs "python pip"
@@ -147,12 +153,32 @@ Examples that implement this task are:
 - Runs "brew install"
 - Runs "pipx"
 - Runs "uv"
-### Build files configuration
-*Maturity: Intermediate*
+### Build environment configuration
+Maturity level: *Basic*
+
+Implemented by 49% of repositories.
 
 Examples that implement this task are: 
-- Uses actions/checkout
-- Runs "git checkout"
+- Uses docker/setup-buildx-action
+- Uses docker/setup-qemu-action
+- Uses actions/github-script
+- Uses docker/login-action
+- Runs "export"
+- Runs "source"
+- Runs "poetry run"
+- Runs "set"
+- Uses conda-incubator/setup-miniconda
+- Plugin org.codehaus.mojo:flatten-maven-plugin
+- Uses actions/setup-python
+- Uses actions/setup-java
+- Uses actions/setup-node
+- Uses docker/setup-qemu-action
+### Build files configuration
+Maturity level: *Intermediate*
+
+Implemented by 13% of repositories.
+
+Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-clean-plugin
 - Runs "curl"
 - Runs "wget"
@@ -161,25 +187,20 @@ Examples that implement this task are:
 - Plugin org.commonjava.maven.plugins:directory-maven-plugin
 - Runs "git fetch"
 ### Optimization
-*Maturity: Advanced*
+Maturity level: *Advanced*
+
+Implemented by 14% of repositories.
 
 Examples that implement this task are: 
 - Uses actions/cache
 - Uses actions/download-artifact
-### Data processing tools
-(optional)
-
-*Maturity: Advanced*
-
-Examples that implement this task are: 
-- Runs "jq"
-- Runs "awk"
-- Runs "unzip"
 # Code quality
 ## Testing
 
 ### Run tests
-*Maturity: Basic*
+Maturity level: *Basic*
+
+Implemented by 23% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-surefire-plugin
@@ -189,8 +210,12 @@ Examples that implement this task are:
 - Runs "python pytest"
 - Runs "make test"
 - Runs "mvn test"
+- Runs "./build/mvn"
+- Runs "python unittest"
 ### Test coverage and validity
-*Maturity: Intermediate*
+Maturity level: *Intermediate*
+
+Implemented by 9% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.jacoco:jacoco-maven-plugin
@@ -198,7 +223,9 @@ Examples that implement this task are:
 - Runs "coverage run"
 - Runs "tox"
 ### Generate test reports
-*Maturity: Intermediate*
+Maturity level: *Intermediate*
+
+Implemented by 10% of repositories.
 
 Examples that implement this task are: 
 - Uses codecov/codecov-action
@@ -208,7 +235,9 @@ Examples that implement this task are:
 ## Linting
 
 ### Automatic code formatting
-*Maturity: Basic*
+Maturity level: *Intermediate*
+
+Implemented by 10% of repositories.
 
 Examples that implement this task are: 
 - Plugin net.revelc.code.formatter:formatter-maven-plugin
@@ -220,7 +249,9 @@ Examples that implement this task are:
 - Uses psf/black
 - Plugin com.github.ekryd.sortpom:sortpom-maven-plugin
 ### Static code quality analysis
-*Maturity: Basic*
+Maturity level: *Intermediate*
+
+Implemented by 5% of repositories.
 
 Examples that implement this task are: 
 - Plugin com.github.spotbugs:spotbugs-maven-plugin
@@ -232,7 +263,9 @@ Examples that implement this task are:
 - Runs "mypy"
 - Runs "pylint"
 ### Static code style analysis
-*Maturity: Basic*
+Maturity level: *Intermediate*
+
+Implemented by 9% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-checkstyle-plugin
@@ -240,7 +273,9 @@ Examples that implement this task are:
 - Runs "ruff check"
 - Runs "pylint"
 ### Verify packaging correctness
-*Maturity: Intermediate*
+Maturity level: *Advanced*
+
+Implemented by 6% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.basepom.maven:duplicate-finder-maven-plugin
@@ -248,36 +283,46 @@ Examples that implement this task are:
 - Plugin org.apache.maven.plugins:maven-enforcer-plugin
 ## Security and compliance
 
-### License checks
-*Maturity: Intermediate*
-
-Examples that implement this task are: 
-- Plugin com.mycila:license-maven-plugin
-- Plugin org.apache.rat:apache-rat-plugin
-- Plugin org.codehaus.mojo:license-maven-plugin
 ### Vulnerability scans
-*Maturity: Advanced*
+Maturity level: *Advanced*
+
+Implemented by 6% of repositories.
 
 Examples that implement this task are: 
 - Uses github/codeql-action/init
 - Uses github/codeql-action/analyze
 - Uses github/codeql-action/autobuild
 ### Sign artifacts
-*Maturity: Advanced*
+Maturity level: *Advanced*
+
+Implemented by 3% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-gpg-plugin
+### License checks
+Maturity level: *Advanced*
+
+Implemented by 2% of repositories.
+
+Examples that implement this task are: 
+- Plugin com.mycila:license-maven-plugin
+- Plugin org.apache.rat:apache-rat-plugin
+- Plugin org.codehaus.mojo:license-maven-plugin
 # Collaboration
 ## Documentation
 
-### Generate from source code
-*Maturity: Basic*
+### Generate documentation from source code
+Maturity level: *Basic*
+
+Implemented by 7% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-javadoc-plugin
 - Plugin org.apache.maven.plugins:maven-plugin-plugin
 ### Prepare or create documentation artifacts
-*Maturity: Intermediate*
+Maturity level: *Basic*
+
+Implemented by 18% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-site-plugin
@@ -287,7 +332,9 @@ Examples that implement this task are:
 - Runs "sphinx-build"
 - Runs "mkdocs"
 ### Publish documentation
-*Maturity: Intermediate*
+Maturity level: *Advanced*
+
+Implemented by 5% of repositories.
 
 Examples that implement this task are: 
 - Plugin org.apache.maven.plugins:maven-scm-publish-plugin
@@ -297,13 +344,17 @@ Examples that implement this task are:
 ## Social coding
 
 ### Commit validation
-*Maturity: Intermediate*
+Maturity level: *Intermediate*
+
+Implemented by 4% of repositories.
 
 Examples that implement this task are: 
 - Uses pre-commit/action
 - Runs "pre-commit run"
 ### Bot commits
-*Maturity: Intermediate*
+Maturity level: *Intermediate*
+
+Implemented by 6% of repositories.
 
 Examples that implement this task are: 
 - Runs "git commit"
@@ -311,7 +362,9 @@ Examples that implement this task are:
 - Runs "git add"
 - Runs "git config"
 ### Issues or PRs management
-*Maturity: Advanced*
+Maturity level: *Advanced*
+
+Implemented by 3% of repositories.
 
 Examples that implement this task are: 
 - Uses actions/stale
