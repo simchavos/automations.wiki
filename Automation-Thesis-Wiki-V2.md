@@ -163,7 +163,6 @@ Examples that implement this task are:
 - Uses actions/setup-java
 - Uses actions/setup-node
 - Uses docker/setup-qemu-action
-- Plugin # Code quality
 ### Optimization
 Maturity level: *Advanced*
 
@@ -172,6 +171,7 @@ Implemented by 14% of repositories on GitHub.
 Examples that implement this task are: 
 - Uses actions/cache
 - Uses actions/download-artifact
+# Code quality
 ## Testing
 
 ### Run tests
