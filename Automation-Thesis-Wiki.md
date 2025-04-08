@@ -58,6 +58,17 @@ Examples that implement this task are:
 - Runs "tar"
 ## Release management
 Automations related to every aspect of the distribution of artifacts.
+### Source control management
+Maturity level: *Advanced*
+
+Implemented by 4% of repositories on GitHub.
+
+Examples that implement this task are: 
+- Plugin io.github.git-commit-id:git-commit-id-maven-plugin
+- Plugin pl.project13.maven:git-commit-id-plugin
+- Plugin org.apache.maven.plugins:maven-scm-plugin
+- Runs "git diff"
+
 ### Source code version control
 Maturity level: *Basic*
 
