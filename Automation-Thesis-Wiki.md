@@ -8,11 +8,13 @@ Maturity level: *Basic*
 Implemented by 14% of repositories on GitHub.
 
 Examples that implement this task are: 
+- Runs "mvn compile"
 - Plugin org.apache.maven.plugins:maven-compiler-plugin
 - Plugin org.eclipse.tycho:tycho-compiler-plugin
 - Plugin org.eclipse.xtend:xtend-maven-plugin
 - Runs "./gradlew build"
 - Uses gradle/gradle-build-action
+- Runs "mvn package"
 ### Dependency management of artifact
 Maturity level: *Basic*
 
@@ -73,6 +75,7 @@ Maturity level: *Intermediate*
 Implemented by 39% of repositories on GitHub.
 
 Examples that implement this task are: 
+- Runs "mvn deploy"
 - Plugin org.apache.maven.plugins:maven-assembly-plugin
 - Plugin org.apache.maven.plugins:maven-deploy-plugin
 - Plugin org.sonatype.plugins:nexus-staging-maven-plugin
