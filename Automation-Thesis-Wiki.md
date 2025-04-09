@@ -14,7 +14,6 @@ Examples that implement this task are:
 - Plugin org.eclipse.xtend:xtend-maven-plugin
 - Runs "./gradlew build"
 - Uses gradle/gradle-build-action
-- Runs "mvn package"
 ### Dependency management of artifact
 Maturity level: *Basic*
 
