@@ -41,7 +41,7 @@ Examples that implement this task are:
 ### Packaging
 Maturity level: *Intermediate*
 
-Implemented by 22% of repositories on GitHub.
+Implemented by 27% of repositories on GitHub.
 
 Examples that implement this task are: 
 - Plugin org.eclipse.tycho:tycho-packaging-plugin
@@ -57,6 +57,13 @@ Examples that implement this task are:
 - Uses gradle/gradle-build-action
 - Runs "zip"
 - Runs "tar"
+- Uses docker/metadata-action
+- Runs "docker build"
+- Uses docker/setup-buildx-action
+- Uses docker/setup-qemu-action
+- Runs "docker run"
+- Uses docker/build-push-action
+- Runs "docker push"
 ## Release management
 Automations related to every aspect of the distribution of artifacts.
 ### Release tagging
@@ -114,19 +121,6 @@ Examples that implement this task are:
 - Plugin pl.project13.maven:git-commit-id-plugin
 - Plugin org.apache.maven.plugins:maven-scm-plugin
 - Runs "git diff"
-### Containerization
-Maturity level: *Advanced*
-
-Implemented by 7% of repositories on GitHub.
-
-Examples that implement this task are: 
-- Uses docker/metadata-action
-- Runs "docker build"
-- Uses docker/setup-buildx-action
-- Uses docker/setup-qemu-action
-- Runs "docker run"
-- Uses docker/build-push-action
-- Runs "docker push"
 # Development
 ## Pipeline
 Automation workflows used in a runner for execution and optimization of CI/CD pipelines.
@@ -332,7 +326,7 @@ Examples that implement this task are:
 - Runs "git push"
 - Runs "git add"
 - Runs "git config"
-### Commit validation
+### Pre-commit hooks
 Maturity level: *Advanced*
 
 Implemented by 4% of repositories on GitHub.
@@ -340,7 +334,7 @@ Implemented by 4% of repositories on GitHub.
 Examples that implement this task are: 
 - Uses pre-commit/action
 - Runs "pre-commit run"
-### Issues or PRs management
+### Issue or PR bots
 Maturity level: *Advanced*
 
 Implemented by 3% of repositories on GitHub.
